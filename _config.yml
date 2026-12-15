@@ -1,0 +1,8 @@
+title: memory
+author: Sabya Challa
+baseurl: "/memory"
+url: "https://sabyachalla.github.io"
+timezone: America/Los_Angeles
+future: true
+permalink: /:title/
+exclude: [README.md]

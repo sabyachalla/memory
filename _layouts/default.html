@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} - {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+{% if page.back %}{% assign back = page.back %}{% elsif page.layout == 'post' %}{% capture back %}/{{ page.category }}/{% endcapture %}{% endif %}
+{% if back %}<a class="back" href="{{ back | relative_url }}" aria-label="Back">&gt;</a>{% endif %}
+<div class="name">{{ site.author }}</div>
+<main>
+{{ content }}
+</main>
+</body>
+</html>

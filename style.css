@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  background: #fff;
+  color: #333;
+  font: 14px/1.2 Arial, Helvetica, sans-serif;
+}
+a { color: inherit; text-decoration: underline; }
+main { padding: 105px 32px 80px 145px; max-width: 560px; }
+h1 { font-size: inherit; font-weight: normal; font-style: italic; margin: 0 0 16px; }
+p { margin: 0 0 16px; }
+article { line-height: 1.6; overflow-wrap: break-word; }
+article h2, article h3 { font-size: inherit; margin: 28px 0 12px; }
+article img { max-width: 100%; }
+article pre { overflow-x: auto; }
+.name { position: absolute; top: 32px; right: 32px; }
+.back { position: absolute; top: 20px; left: 20px; padding: 12px; text-decoration: none; }
+@media (max-width: 600px) { main { padding-left: 32px; } }
