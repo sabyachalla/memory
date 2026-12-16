@@ -23,8 +23,8 @@ Puts - you're waiting to get paid.
 Calls - you're waiting to pay.
 
 Exercising a put means receiving the strike price, but later. 
-With a $100 strike, that's $100 of future money. When interest rates rise, its present value falls, so the put is worth less.
+With a $100 strike, that's $100 of future money. When interest rates rise, its present value falls, so the put is worth less.<br>
 A call is the reverse. Exercising it means paying the strike price later. 
 When rates rise, the present value of what you'll owe falls, so the call is worth more.
 
-**Higher rates shrink the present value of the strike. That's bad if you're receiving it (put) and good if you're paying it (call).**
+<mark>Higher rates shrink the present value of the strike. That's bad if you're receiving it (put) and good if you're paying it (call).</mark>
