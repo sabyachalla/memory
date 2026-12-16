@@ -4,7 +4,7 @@ title: "pricing options"
 category: 1
 ---
 
-_Say you have some money._
+## Say you have some money.
 
 If you were to purchase a stock... 
   Buy 10 shares of Z stock at $100 per share. Costs $1000.
