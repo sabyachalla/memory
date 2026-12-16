@@ -40,10 +40,10 @@ An option lets you profit from a stock's rise for a small fraction of what the s
 
 ## Option contracts are either calls or puts.
 
-call = the right to buy at a fixed price; you're betting the stock rises
-put = the right to sell at a fixed price; you're betting the stock falls
+- call = the right to buy at a fixed price; you're betting the stock rises
+- put = the right to sell at a fixed price; you're betting the stock falls
 
-strike price = the fixed exercise price
+- **strike price** = the fixed exercise price
 premium = the fee you pay for the option contract
 expiration = the day the deal ends
 exercise = actually using your right to sell/buy
@@ -62,13 +62,16 @@ On the last day, the put profits only below $47, and the call only above $53.
 At $65 you use your call, so a seller without the share must buy it at $65.
 You pay only $50, so the seller loses $12 even after keeping your $3. At $80, they'd lose $27.
 
-## Interest rates affect the value.
 
+## Let's involve the Fed.
+
+Text
 
 
 ## The obvious link: insurance.
 
 Insurance behaves similarly to an option put.
+
 | Insurance | Put option |
 |---|---|
 | You pay a premium | You pay a premium |
